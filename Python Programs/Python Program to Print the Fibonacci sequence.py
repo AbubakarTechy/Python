@@ -11,7 +11,7 @@ nterms = int(input("How many terms? "))
 # Initial two numbers of Fibonacci sequence
 n1, n2 = 0, 1
 count = 0
-
+ 
 # Validate input
 if nterms <= 0:
     print("Please enter a positive integer.")
